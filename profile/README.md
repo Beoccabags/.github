@@ -132,4 +132,4 @@ For a product question, personal advice or help with an order, use our [contact 
   <a href="https://www.instagram.com/beocca.bags/">Instagram</a> ·
   <a href="https://www.linkedin.com/company/beocca-bags/">LinkedIn</a>
 </p>
-<p align="center"><sub>Beocca · Doetinchem, the Netherlands · Bags for the Bold</sub></p>
+<p align="center"><sub>Beocca · Doetinchem, the Netherlands · Made to last.</sub></p>
