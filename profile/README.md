@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://www.beocca.com/en"><img src="https://raw.githubusercontent.com/Beoccabags/.github/main/profile/assets/beocca-logo.jpg" alt="Beocca · Bags for the Bold" width="300"></a>
+  <a href="https://www.beocca.com/en"><img src="https://raw.githubusercontent.com/Beoccabags/.github/main/profile/assets/beocca-hoofdlogo-zwart-goud-op-beige.png" alt="Beocca · Made to last." width="420"></a>
 </p>
 
 <h1 align="center">Beocca on GitHub</h1>
